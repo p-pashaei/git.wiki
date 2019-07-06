@@ -27,8 +27,6 @@
 
 ### 8 Pushing files in local repository to GitHub repository : 
       $ git push origin master
-      git push origin master
 
-### 8 
       
 
