@@ -9,7 +9,7 @@
 
 ### 3 Creating a local repository
       $ git init Mytest
-      `if created successfully : Initialized empty Git repository in /home/akshay/Mytest/.git/`
+      * if created successfully : Initialized empty Git repository in /home/akshay/Mytest/.git/ 
       $ cd Mytest
 
 ### 4 Creating a README file to describe the repository : 
@@ -29,4 +29,3 @@
       $ git push origin master
 
       
-`hjjdskhjd`
