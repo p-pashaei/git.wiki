@@ -1,4 +1,3 @@
-# Create repository in linux
 
 ###  1 Download and install Git for Linux :
       $ sudo apt-get install git
