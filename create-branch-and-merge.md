@@ -3,7 +3,7 @@
         * checkout : change branch 
         * -b : new branch
 ### 2 Add and Remove File in Branch : 
-      $ getit bfile
+      $ gedit bfile
       $ git rm samplefile
 
 ### 3 Add and Commit :
